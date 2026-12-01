@@ -1,0 +1,24 @@
+Logic self-test execution (Java 21)
+
+PASS: TC01 add car
+PASS: TC02 add motorcycle
+PASS: TC03 add van
+PASS: TC04 register customer
+PASS: TC05 reject duplicate customer ID
+PASS: TC06 reject duplicate registration
+PASS: TC07 rent available vehicle and calculate Tk 28,000
+PASS: TC08 reject unavailable vehicle
+PASS: TC09 reject zero rental days
+PASS: TC11 reject unknown customer
+PASS: TC12 on-time return has no late fee and vehicle available
+PASS: TC13 van late fee is Tk 24,000
+PASS: TC14 unknown vehicle search returns null
+PASS: TC15 customer rental history is filtered
+PASS: TC16 available vehicles exclude active rentals
+PASS: TC17 revenue report includes completed payments
+PASS: TC18 save/load restores vehicles, customers and rentals
+PASS: TC19 loaded rental retains shared vehicle reference
+PASS: Polymorphism: motorcycle 7-day price is Tk 9,975
+PASS: Polymorphism: van 5-day price is Tk 33,000
+
+20 checks passed.
